@@ -10,9 +10,24 @@
 ## Singapore, 17 - 21 February 2020
 
 
-### Workshop Programme 
 
 ### Announcements 
+
+### Background
+The ASEAN Regional Climate Data, Analysis and Projections (ARCDAP) workshop series was first held in 2018, in response to a proposal from the WMO Regional Association (RA) V Working Group on Climate Services (WG-CLS) for the ASEAN region to enhance synergies in generating regional/national climate change projections. Following recommendations gathered over the past two workshops (see meeting reports for [ARCDAP-1](www.tinyurl.com/bpw-meeting-report) and [ARCDAP-2](www.tinyurl.com/ARCDAP2-workshop-report)), ARCDAP-3 will focus on building a shared regional framework for evaluating the latest ensemble of general circulation models (GCM) simulations from from the Coupled Model Intercomparison Project (CMIP6) and to improve regional knowledge in climate processes, variability and change.
+
+### Why CMIP6?
+An important aspect is the need for ASEAN climate change practitioners to upgrade their
+knowledge of the latest global climate model database. Current regional studies are driven by
+output from preceding global databases, CMIP3 and CMIP5, and will need to move to the latest
+available database, CMIP6. Taking advantage of the successful prior ARCDAP workshops in
+building common knowledge and establishing a regional community, ARCDAP-3 is an ideal
+platform to support ASEAN National Meteorological and Hydrological Services (NMHSs),
+related national agencies, and other academics into their next phase of national climate
+projection work. The ARCDAP-3 workshop will endeavour to deliver this outcome through
+presentations, discussions and hands-on sessions to bring participants up to speed with the
+knowledge of the CMIP6 database, experimental design, current data availability and using the
+latest evaluation tools.
 
 ### Registration 
 Participation is **by invitation only**, participants from ASEAN National Meteorological and Hydrological Services (NMHSs) will be nominated by their respective Director-Generals. Once nominations are received nominees will receive registration instructions through email. 
