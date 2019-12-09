@@ -15,6 +15,6 @@
 ### Announcements 
 
 ### Registration 
-Participation is by invitation only, participants from ASEAN National Meteorological and Hydrological Services (NMHSs) will be nominated by their respective Director-Generals. Once nominations are received nominees will receive registration instructions through email. 
+Participation is **by invitation only**, participants from ASEAN National Meteorological and Hydrological Services (NMHSs) will be nominated by their respective Director-Generals. Once nominations are received nominees will receive registration instructions through email. 
 
 
