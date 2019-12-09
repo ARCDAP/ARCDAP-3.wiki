@@ -1,1 +1,1 @@
-For enquires
+Contact information for enquiries will be updated soon
