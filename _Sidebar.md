@@ -1,7 +1,7 @@
 **General Information**
-  * [Programme](https://github.com/ARCDAP/ARCDAP-3/wiki)
+  * [Programme and Presentations](https://github.com/ARCDAP/ARCDAP-3/wiki/Presentations)
   * [Concept Note](https://github.com/ARCDAP/ARCDAP-3/wiki)
-  * [Presentations](https://github.com/ARCDAP/ARCDAP-3/wiki)
+  * [Invited Experts](https://github.com/ARCDAP/ARCDAP-3/wiki/Invited-Experts)
   * [Feedback Form](https://github.com/ARCDAP/ARCDAP-3/wiki)
 
 **Technical Information**
