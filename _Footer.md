@@ -1,1 +1,1 @@
-Contact information for enquiries will be updated soon
+Please direct your inquiries to the organising secretariat, Mr Gerald Lim at Gerald_LIM@nea.gov.sg. 
