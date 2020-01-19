@@ -25,6 +25,6 @@ Dr Srivatsan works as a Senior Research Fellow in the Climate, Weather and Water
 
 
 ### [Dr Koh Tieh Yong](https://www.suss.edu.sg/about-suss/faculty-and-staff/detail/koh-tieh-yong)
-
+Dr Koh Tieh-Yong is an Associate Professor at the Singapore University of Social Sciences (SUSS) where he teaches sustainability science. He previously worked at the Earth Observatory of Singapore (EoS) at Nanyang Technological University (NTU) and is now also a member of the WMO Working Group on Numerical Experimentation (WGNE) Madden-Julian Oscillation (MJO) Task Force. Dr Koh has been an inveited expert at other CCRS-organised workshops such as the S2S-SEA III and Weather Predictions by Numerical Methods Module 1 (WPNM-M1). 
 
 
