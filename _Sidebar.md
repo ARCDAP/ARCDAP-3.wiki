@@ -5,9 +5,9 @@
   * [Feedback Form](https://github.com/ARCDAP/ARCDAP-3/wiki)
 
 **Technical Information**
-  * [Instructions for installing VM](https://github.com/ARCDAP/ARCDAP-3/wiki)
+  * [Instructions for installing VM](https://drive.google.com/file/d/1FtPwOX7m9-gVBZJxWRWxCMOhcO0Emek-/view?usp=sharing)
   * [VM for ARCDAP-3](https://github.com/ARCDAP/ARCDAP-3/wiki)
   * [GCM Assignment](https://github.com/ARCDAP/ARCDAP-3/wiki)
-  * [Model Evaluation Worksheet](https://github.com/ARCDAP/ARCDAP-3/wiki)
+  * [Model Evaluation Worksheet](https://github.com/ARCDAP/ARCDAP-3/tree/master/ESM_Worksheets)
  
 
