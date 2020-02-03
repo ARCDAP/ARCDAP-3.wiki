@@ -13,6 +13,8 @@
 
 ### Announcements 
 
+[3 Feb 2020, Mon] Updated Links for the Installation of VM document and the download link for the VM. Added link for the Pre-Workshop Brief and Instructions for participants. Updated the link for the Programme (a.o. 3/2/20). 
+
 ### Background
 The ASEAN Regional Climate Data, Analysis and Projections (ARCDAP) workshop series was first held in 2018, in response to a proposal from the WMO Regional Association (RA) V Working Group on Climate Services (WG-CLS) for the ASEAN region to enhance synergies in generating regional/national climate change projections. Following recommendations gathered over the past two workshops (see meeting reports for [ARCDAP-1](https://www.tinyurl.com/bpw-meeting-report) and [ARCDAP-2](https://www.tinyurl.com/ARCDAP2-workshop-report)), ARCDAP-3 will focus on building a shared regional framework for evaluating the latest ensemble of general circulation models (GCM) simulations from from the Coupled Model Intercomparison Project (CMIP6) and to improve regional knowledge in climate processes, variability and change.
 
