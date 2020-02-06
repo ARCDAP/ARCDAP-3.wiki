@@ -25,7 +25,7 @@ Dr Valeriu Predoi and Dr Lee de Mora are part of the core development team of th
 *In this presentation, we will present step-wise diagnostics applied to CMIP/AMIP to assess and validate models' fidelity in representing the mean evolution of monsoons, ENSO-monsoon relationship, boreal summer intraseasonal variability, and MJO. We will also discuss how the modes of variability and their association with monsoons are projected to change in a changing climate.*
 
 ### [Dr Fredolin Tangang](https://ukm.pure.elsevier.com/en/persons/fredolin-tangang-tajudin-mahmud) 
-
+**Projections of mean climate and extremes over Southeast Asia based on CORDEX-SEA simulations**
 
 ### [Dr Srivatsan Raghavan](https://www.tmsi.nus.edu.sg/wp-content/uploads/webfiles/CV_EMID-Sri.pdf)
 **A preliminary evaluation of CMIP6 GCMs towards the precipitation regime over Southeast Asia**
