@@ -1,16 +1,16 @@
 ### [Dr Simon Marsland](https://people.csiro.au/M/S/Simon-Marsland)
 **Introduction to CMIP database** <br>
-**CMIP6 science questions and advancements**
+**CMIP6 science questions and advancements** <br>
 **Climate Change in Australia and plans for NextGen Projections**
 
 
 ### [Ms Claire Trenham](https://people.csiro.au/T/C/claire-trenham) 
-**Introduction to Synda**
+**Introduction to Synda** <br>
 **Climate Change in Australia and plans for NextGen Projections**
 
-[Mr Francois Delage](http://www.bom.gov.au/research/researchers/Francois-Delage.shtml) 
-**The CMIP6 database**
-**CMIP6 and ESMValTool for climate change projection studies**
+### [Mr Francois Delage](http://www.bom.gov.au/research/researchers/Francois-Delage.shtml) 
+**The CMIP6 database** <br>
+**CMIP6 and ESMValTool for climate change projection studies** <br>
 **Climate Change in Australia and plans for NextGen Projections**
 
 ### [Dr Valeriu Predoi](https://people.ncas.ac.uk/people/view/412) and [Dr Lee de Mora](https://www.pml.ac.uk/People/Science_Staff/Dr_Lee_de_Mora)
