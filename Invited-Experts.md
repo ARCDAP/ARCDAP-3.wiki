@@ -8,7 +8,6 @@
   
 
 ### [Dr Valeriu Predoi](https://people.ncas.ac.uk/people/view/412) and [Dr Lee de Mora](https://www.pml.ac.uk/People/Science_Staff/Dr_Lee_de_Mora)
-Dr Valeriu Predoi and Dr Lee de Mora are part of the core development team of the Earth System Model Evaluation Tool (ESMValTool). ESMValTool is a community diagnostics and performance metrics tool for the evaluation of Earth System Models (ESMs) that allows for routine comparison of single or multiple models, either against predecessor versions or against observations. In the long term, the development team envisage running ESMValTool alongside the Earth System Grid Federation (ESGF) as part of a more routine evaluation of CMIP model simulations while utilizing observations available in standard formats (obs4MIPs) or provided by the user. <br>
 **Introduction to ESMValTool** <br>
 **Getting Started with ESMValTool** <br>
 **Understanding ESMValTool**
