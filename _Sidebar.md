@@ -8,6 +8,6 @@
   * [Instructions for installing VM](https://drive.google.com/open?id=1hosIdlNdQ09nk-YIO0NEt2Y05A7H4jIP)
   * [VM for ARCDAP-3](https://drive.google.com/open?id=1uRSvyvXMQKPH5PHKmFLnLoD-wjv9l_A_)
   * [Pre-Instructions (Participants)](https://drive.google.com/file/d/1PxLNdnUPjBBeZIXOBgGO7oe00qrJm2XC/view?usp=sharing)
-  * [Model Evaluation Worksheet](https://github.com/ARCDAP/ARCDAP-3/tree/master/ESM_Worksheets)
+  * [Model Evaluation Worksheet](https://github.com/ARCDAP/ARCDAP-3/)
  
 
