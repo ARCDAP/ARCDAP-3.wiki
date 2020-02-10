@@ -7,11 +7,12 @@
 # Third Workshop on ASEAN Regional Climate Data, Analysis and Projections (ARCDAP-3) 
 
 
-## Singapore, 17 - 21 February 2020
+## Singapore, 17 - 21 February 2020 [POSTPONED]
 
 
 
 ### Announcements 
+[10 Feb 2020, Mon] The ARCDAP-3 workshop has been postponed from its original date, 17 - 21 Feb 2020, in consideration of the rapidly evolving 2019 novel coronavirus (2019-nCov) situation in Singapore. Further information and updates will be communicated to registered participants and experts via email.  
 
 [3 Feb 2020, Mon] Updated Links for the Installation of VM document and the download link for the VM. Added link for the Pre-Workshop Brief and Instructions for participants. Updated the link for the Programme (a.o. 3/2/20). 
 
