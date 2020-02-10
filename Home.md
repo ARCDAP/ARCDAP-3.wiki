@@ -7,7 +7,7 @@
 # Third Workshop on ASEAN Regional Climate Data, Analysis and Projections (ARCDAP-3) 
 
 
-## Singapore, 17 - 21 February 2020 [POSTPONED]
+## Singapore, ~~17 - 21 February 2020~~ [POSTPONED]
 
 
 
