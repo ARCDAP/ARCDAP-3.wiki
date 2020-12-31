@@ -4,15 +4,18 @@
 
 <img src="http://www.climateaction150.ca/ca150/partnerlogo1.png" width="600" height="114">
 
-# Third Workshop on ASEAN Regional Climate Data, Analysis and Projections (ARCDAP-3) 
+# Virtual Third Workshop on ASEAN Regional Climate Data, Analysis and Projections (ARCDAP-3 Virtual) 
 
 
-## Singapore, ~~17 - 21 February 2020~~ [POSTPONED]
+## Singapore (Virtual), 15 - 18 March 2021
 
 
 
 ### Announcements 
-[10 Feb 2020, Mon] The ARCDAP-3 workshop has been **postponed** from its original date, 17 - 21 Feb 2020, in consideration of the rapidly evolving 2019 novel coronavirus (2019-nCov) situation in Singapore. Further information and updates will be communicated to registered participants and experts via email.  
+
+[18 Dec 2020, Mon] The ARCDAP-3 workshop will be taking place virtually from **15 - 18 March 2021**. More information will be communicated to registered participants and experts in the weeks leading up to the workshop. 
+
+[10 Feb 2020, Mon] The ARCDAP-3 workshop has been **postponed** from its original date, 17 - 21 Feb 2020, in consideration of the rapidly evolving Coronavirus Disease 2019 (COVID-19) situation in Singapore. Further information and updates will be communicated to registered participants and experts via email.  
 
 [3 Feb 2020, Mon] Updated Links for the Installation of VM document and the download link for the VM. Added link for the Pre-Workshop Brief and Instructions for participants. Updated the link for the Programme (a.o. 3/2/20). 
 
