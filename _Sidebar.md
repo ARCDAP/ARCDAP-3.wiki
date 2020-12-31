@@ -1,6 +1,6 @@
 **General Information**
   * [Programme and Presentations](https://drive.google.com/file/d/19c__pS23FrQnNH7p5Gtb1ZjkD686YT7a/view?usp=sharing)
-  * [Concept Note](https://drive.google.com/open?id=0B-f3SmvrGgOfVzlzLWZNR3JiWUZnOWMxY2Q5MXJEVUhOenhV)
+  * [Concept Note](https://drive.google.com/file/d/1E-_Bc9F7F8o2lPyzIAnvWZKx7A0EA_bW/view?usp=sharing)
   * [Invited Experts](https://github.com/ARCDAP/ARCDAP-3/wiki/Invited-Experts)
   * [Venue Airport Transfer](http://www.stayfareast.com/-/media/F935A508EA91405D8F69AC0FCA885670.ashx)
   * Feedback Form (t.b.c)
