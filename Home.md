@@ -31,11 +31,9 @@ building common knowledge and establishing a regional community, ARCDAP-3 is an 
 platform to support ASEAN National Meteorological and Hydrological Services (NMHSs),
 related national agencies, and other academics into their next phase of national climate
 projection work. The ARCDAP-3 workshop will endeavour to deliver this outcome through
-presentations, discussions and hands-on sessions to bring participants up to speed with the
+presentations and discussions to bring participants up to speed with the
 knowledge of the CMIP6 database, experimental design, current data availability and using the
 latest evaluation tools.
 
 ### Registration 
 Participation is **by invitation only**, participants from ASEAN National Meteorological and Hydrological Services (NMHSs) will be nominated by their respective Director-Generals. Once nominations are received nominees will receive registration instructions through email. 
-
-
