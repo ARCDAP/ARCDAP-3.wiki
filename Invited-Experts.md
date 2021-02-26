@@ -13,21 +13,6 @@
 **CMIP6 and ESMValTool for climate change projection studies** <br>
 **Climate Change in Australia and plans for NextGen Projections**
 
-### [Dr Valeriu Predoi](https://people.ncas.ac.uk/people/view/412) and [Dr Lee de Mora](https://www.pml.ac.uk/People/Science_Staff/Dr_Lee_de_Mora)
-**Introduction to ESMValTool** <br>
-**Getting Started with ESMValTool** <br>
-**Understanding ESMValTool**
-
-
-
-
-### [Dr H. Annamalai](http://iprc.soest.hawaii.edu/people/annamalai.php) 
-**Processes governing Monsoons and tropical modes of variability** <br>
-*In this presentation, first we will discuss the basic processes governing the mean evolution of the summer and winter monsoons that influence the climate over South and Southeast Asia. Second, we will discuss processes responsible for the dominant modes of tropical interannual variability (ENSO) and intraseasonal variability (MJO). Third, we will discuss the climate variability of the tropical Indian Ocean. Finally, we will present how these different modes of variability impact the monsoon intraseasonal and interannual variations.* 
- 
-
-**Application of Process-based diagnostics on CMIP data base to assess monsoons and tropical modes of variability** <br>
-*In this presentation, we will present step-wise diagnostics applied to CMIP/AMIP to assess and validate models' fidelity in representing the mean evolution of monsoons, ENSO-monsoon relationship, boreal summer intraseasonal variability, and MJO. We will also discuss how the modes of variability and their association with monsoons are projected to change in a changing climate.*
 
 ### [Dr Fredolin Tangang](https://ukm.pure.elsevier.com/en/persons/fredolin-tangang-tajudin-mahmud) 
 **Projections of mean climate and extremes over Southeast Asia based on CORDEX-SEA simulations**
